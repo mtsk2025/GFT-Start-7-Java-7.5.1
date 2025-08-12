@@ -1,0 +1,14 @@
+Configuração do MySQL
+Para rodar este projeto, você precisará ter um banco de dados MySQL em execução. Siga os passos abaixo para a configuração:
+
+Instale o MySQL Server e o MySQL Connector/J (o driver JDBC para Java).
+
+Crie um banco de dados chamado kanban.
+
+Altere as constantes URL, USER e PASSWORD na classe GerenciadorDeBoards.java para as suas credenciais.
+
+Java
+
+private static final String URL = "jdbc:mysql://localhost:3306/kanban";
+private static final String USER = "root";
+private static final String PASSWORD = "password";
